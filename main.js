@@ -133,7 +133,7 @@ function boardTexture() {
   g.lineWidth = u * 0.035;
   g.strokeRect(o - u * 0.09, o - u * 0.09, 8 * u + u * 0.18, 8 * u + u * 0.18);
   g.fillStyle = '#8f928c';
-  g.font = `500 ${u * 0.24}px "Albert Sans", system-ui, sans-serif`;
+  g.font = `500 ${u * 0.24}px "Figtree", system-ui, sans-serif`;
   g.textAlign = 'center';
   g.textBaseline = 'middle';
   for (let i = 0; i < 8; i++) {

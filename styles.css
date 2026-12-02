@@ -7,8 +7,8 @@
   --brass: #c49a4c;
   --line: #2a323a;
   --gutter: clamp(20px, 5vw, 72px);
-  --display: 'Imbue', 'Times New Roman', serif;
-  --text: 'Albert Sans', system-ui, sans-serif;
+  --display: 'Fraunces', Georgia, serif;
+  --text: 'Figtree', system-ui, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -37,7 +37,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding: 16px var(--gutter); pointer-events: none;
 }
 .top > * { pointer-events: auto; }
-.mark { font: 600 24px/1 var(--display); letter-spacing: 0.01em; text-decoration: none; }
+.mark { font: 600 20px/1 var(--display); font-variation-settings: 'SOFT' 100; text-decoration: none; }
 .mark { transition: opacity 0.3s; }
 .past .mark { opacity: 0; pointer-events: none; }
 .top nav { display: flex; align-items: center; gap: clamp(12px, 2vw, 26px); font-size: 15px; }
@@ -64,7 +64,7 @@ main { position: relative; z-index: 2; pointer-events: none; }
 
 .hero-text { pointer-events: auto; width: 100%; display: grid; grid-template-columns: 1fr minmax(300px, 400px); gap: 24px 48px; align-items: start; }
 .hero-side { padding-top: 10px; }
-h1 { font: 600 clamp(64px, 10vw, 150px)/0.86 var(--display); letter-spacing: -0.02em; text-wrap: balance; }
+h1 { font: 500 clamp(50px, 7.2vw, 108px)/0.98 var(--display); font-variation-settings: 'SOFT' 100; letter-spacing: -0.03em; text-wrap: balance; }
 .lede { font-size: clamp(17px, 1.5vw, 20px); max-width: 44ch; text-wrap: pretty; }
 .how { margin-top: 12px; color: var(--brass); font-weight: 500; }
 .row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -73,7 +73,7 @@ h1 { font: 600 clamp(64px, 10vw, 150px)/0.86 var(--display); letter-spacing: -0.
   pointer-events: auto; width: min(480px, 100%); padding: clamp(24px, 3vw, 36px);
   background: #12171cf2; border-radius: 14px; box-shadow: 0 30px 70px -24px #000;
 }
-.panel h2 { font: 600 clamp(40px, 4.4vw, 58px)/0.95 var(--display); text-wrap: balance; }
+.panel h2 { font: 500 clamp(28px, 2.5vw, 36px)/1.1 var(--display); font-variation-settings: 'SOFT' 100; letter-spacing: -0.015em; overflow-wrap: anywhere; text-wrap: balance; }
 .job { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; }
 .logo { width: 56px; height: 56px; padding: 9px; object-fit: contain; background: #f3efe6; border-radius: 12px; }
 .logo.full { padding: 0; object-fit: cover; }
