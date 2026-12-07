@@ -469,8 +469,8 @@ function frame() {
     have.s += (want.s - have.s) * c;
     camera.position.copy(have.p);
     if (!still) {
-      camera.position.x += mouse.x * 0.5 + Math.sin(time * 0.25) * 0.12;
-      camera.position.y += -mouse.y * 0.3 + Math.sin(time * 0.31) * 0.05;
+      camera.position.x += mouse.x * 0.5;
+      camera.position.y += -mouse.y * 0.3;
     }
     camera.lookAt(have.t);
   }
